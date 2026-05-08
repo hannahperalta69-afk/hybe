@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HYBE | Transformación Digital Sostenible</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      background: #0a0a0a;
+      color: #ffffff;
+      overflow-x: hidden;
+      line-height: 1.75;
+    }
+    header {
+      background: linear-gradient(to right, #1a001f, #2a0033);
+      padding: 15px 0;
+      position: fixed;
+      width: 100%;
+      z-index: 1000;
+      text-align: center;
+    }
+    nav button {
+      background: #ff0066;
+      color: white;
+      border: none;
+      padding: 13px 22px;
+      margin: 0 8px;
+      border-radius: 50px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: all 0.3s;
+    }
+    nav button:hover {
+      background: #ff3399;
+      transform: scale(1.1);
+    }
+
+    .section {
+      min-height: 100vh;
+      padding: 110px 10% 80px;
+      display: none;
+      background-size: cover;
+      background-position: center;
+      position: relative;
+    }
+    .section::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background: rgba(0,0,0,0.65);
+    }
+    .content { position: relative; z-index: 2; max-width: 1100px; margin: 0 auto; }
+    .active { display: block; }
+
+    h1, h2 { color: #ff3399; }
+    .card {
+      background: rgba(255,255,255,0.12);
+      border-radius: 15px;
+      padding: 30px;
+      margin: 25px 0;
+      transition: all 0.5s ease;
+      backdrop-filter: blur(8px);
+    }
+    .card:hover {
+      transform: translateY(-15px);
+      background: rgba(255, 51, 153, 0.28);
+      box-shadow: 0 15px 35px rgba(255, 51, 153, 0.4);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: rgba(0,0,0,0.6);
+      margin: 25px 0;
+    }
+    th, td { 
+      padding: 16px; 
+      border: 1px solid #ff3399; 
+      text-align: left; 
+    }
+    th { background: #ff0066; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <button onclick="showSection(0)">🏠 Inicio</button>
+      <button onclick="showSection(1)">📌 Modelo</button>
+      <button onclick="showSection(2)">🔍 DOFA</button>
+      <button onclick="showSection(3)">🎯 Objetivos</button>
+      <button onclick="showSection(4)">📋 Plan de Acción</button>
+      <button onclick="showSection(5)">📊 Seguimiento</button>
+      <button onclick="showSection(6)">✨ Conclusión</button>
+    </nav>
+  </header>
+
+  <!-- 1. Portada -->
+  <div class="section active" id="sec0" style="background-image: url('https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?q=80&w=1920')">
+    <div class="content" style="text-align:center; padding-top:140px;">
+      <h1 style="font-size:4.2rem;">Transformación Digital Sostenible</h1>
+      <h2>HYBE Corporation</h2>
+      <p style="font-size:1.9rem;">BTS y ARMY como Agentes de Cambio</p>
+      <p>Propuesta Estratégica - Parte II (2026-2028)</p>
+    </div>
+  </div>
+
+  <!-- 2. Modelo -->
+  <div class="section" id="sec1" style="background-image: url('https://images.unsplash.com/photo-1516450360452-7a1f6b5e5b5f?q=80&w=1920')">
+    <div class="content">
+      <h2>1. Modelo de Transformación Digital Elegido</h2>
+      <div class="card">
+        <h3>Modelo Centrado en el Ser Humano y la Sostenibilidad</h3>
+        <p>Se seleccionó el Modelo Centrado en el Ser Humano y la Sostenibilidad, adaptado de marcos internacionales como Capgemini y MIT Center for Digital Business. Este enfoque es el más adecuado porque HYBE ya cuenta con una base tecnológica sólida a través de Weverse y Supertone.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. DOFA -->
+  <div class="section" id="sec2" style="background-image: url('https://images.unsplash.com/photo-1603739903234-0c5f5b5f5f5f?q=80&w=1920')">
+    <div class="content">
+      <h2>2. Diagnóstico DOFA</h2>
+      <div class="card">
+        <h3>Fortalezas</h3>
+        <p>HYBE cuenta con una plataforma digital consolidada como Weverse, una comunidad ARMY extremadamente activa y leal, la gran influencia cultural de BTS y una sólida capacidad financiera.</p>
+      </div>
+      <div class="card">
+        <h3>Debilidades</h3>
+        <p>Alto consumo de plástico, hiperproducción que genera burnout y la insuficiente integración de prácticas ESG.</p>
+      </div>
+      <div class="card">
+        <h3>Oportunidades</h3>
+        <p>Liderar el K-pop sostenible, co-creación con ARMY y desarrollo de nuevos modelos de negocio ecológicos.</p>
+      </div>
+      <div class="card">
+        <h3>Amenazas</h3>
+        <p>Críticas de fans, regulaciones ESG más estrictas y riesgo de pérdida de confianza.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. Objetivos -->
+  <div class="section" id="sec3" style="background-image: url('https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1920')">
+    <div class="content">
+      <h2>3. Objetivos</h2>
+      <div class="card">
+        <h3>Objetivo General</h3>
+        <p>Implementar una transformación digital sostenible que reduzca el impacto ambiental y posicione a BTS y ARMY como agentes de cambio.</p>
+      </div>
+      <div class="card">
+        <h3>Objetivos Específicos</h3>
+        <p>• Reducir significativamente el uso de plástico.<br>
+           • Migrar a energías renovables.<br>
+           • Mejorar el bienestar del talento.<br>
+           • Involucrar activamente a ARMY.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. Plan de Acción -->
+  <div class="section" id="sec4" style="background-image: url('https://images.unsplash.com/photo-1511671782779-c97d3d060f8f?q=80&w=1920')">
+    <div class="content">
+      <h2>4. Plan de Acción</h2>
+      <table>
+        <tr><th>Estrategia</th><th>Actividades Principales</th><th>Plazo</th><th>Presupuesto Estimado</th></tr>
+        <tr><td>Digitalización Verde</td><td>Migración de servidores y optimización de Weverse</td><td>2026-2027</td><td>US$ 10 millones</td></tr>
+        <tr><td>Productos Sostenibles</td><td>Álbumes ecológicos y lightsticks duraderos</td><td>2026-2028</td><td>US$ 18 millones</td></tr>
+        <tr><td>Bienestar del Talento</td><td>Derecho a desconexión y salud mental</td><td>2026</td><td>US$ 4 millones</td></tr>
+        <tr><td>Engagement con ARMY</td><td>Campañas y co-creación sostenible</td><td>Continuo</td><td>US$ 3.5 millones</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- 6. Seguimiento -->
+  <div class="section" id="sec5" style="background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1920')">
+    <div class="content">
+      <h2>5. Seguimiento y Control</h2>
+      <div class="card">
+        <h3>Indicadores Clave de Desempeño</h3>
+        <p>Reducción de plástico, porcentaje de energía renovable, satisfacción del talento y participación de ARMY. Monitoreo mediante dashboard en Weverse y auditorías anuales.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 7. Conclusión - HYBE Insight -->
+  <div class="section" id="sec6" style="background-image: url('https://images.unsplash.com/photo-1542831371-29b0b0a0b0b0?q=80&w=1920')">
+    <div class="content" style="text-align:center; max-width:1000px; margin:auto;">
+      <h2>Conclusión</h2>
+      <p>La implementación exitosa de esta propuesta permitirá a HYBE no solo resolver las contradicciones actuales entre innovación digital y responsabilidad ambiental, sino también consolidarse como líder responsable en la industria del entretenimiento.</p>
+      <p>Esta experiencia ha reforzado nuestra visión como gestores de cambio: la verdadera transformación digital debe equilibrar tecnología, sostenibilidad y el bienestar de las personas.</p>
+      <p><strong>HYBE, a través de iniciativas como HYBE Insight, tiene el potencial de liderar un entretenimiento más consciente y sostenible a nivel global.</strong></p>
+    </div>
+  </div>
+
+  <script>
+    function showSection(n) {
+      document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+      document.getElementById('sec' + n).classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>
